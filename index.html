@@ -197,7 +197,7 @@ function renderOverview() {
     j.tasks.forEach(function (t) { if (owners.indexOf(t.owner) < 0) owners.push(t.owner); if (objs.indexOf(t.obj) < 0) objs.push(t.obj); });
     var h = '<div class="filters"><select id="fo"><option value="">全部目標</option>' + objs.map(function (o) { return '<option>' + esc(o) + '</option>'; }).join('') + '</select>' +
       '<select id="fp"><option value="">全部負責人</option>' + owners.map(function (o) { return '<option>' + esc(o) + '</option>'; }).join('') + '</select>' +
-      '<select id="fs"><option value="">全部狀態</option><option>未開始</option><option>進行中</option><option>已完成</option><option>延誤</option><option value="逾期">逾期</option></select></div><div id="ov"></div>';
+      '<select id="fs"><option value="">全部狀態</option><option>未開始</option><option>進行中</option><option>已完成</option><option value="逾期">逾期</option></select></div><div id="ov"></div>';
     app.innerHTML = h;
     function draw() {
       var fo = document.getElementById('fo').value, fp = document.getElementById('fp').value, fs = document.getElementById('fs').value, out = '';
